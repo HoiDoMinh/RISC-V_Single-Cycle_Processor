@@ -1,0 +1,97 @@
+D:/DATA/RTLDesign/project2/HDL_CODE/Instruction_Memory.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/Instruction_Memory.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/ALU_control.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/ALU_control.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/PCPlus4.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/PCPlus4.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/Program_Counter.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/Program_Counter.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/module_top.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/module_top.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/ALU.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/ALU.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/Data_Memory.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/Data_Memory.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/MUX1.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/MUX1.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/MUX2.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/MUX2.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/Reg_File.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/Reg_File.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/ImmGen.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/ImmGen.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/MUX3.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/MUX3.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} {D:/DATA/RTLDesign/project2/HDL_CODE/Control_Unit .v} {0 {vlog -work work {D:/DATA/RTLDesign/project2/HDL_CODE/Control_Unit .v}
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/AND_Logic.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/AND_Logic.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/Adder.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/Adder.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}} D:/DATA/RTLDesign/project2/HDL_CODE/top_tb.v {0 {vlog -work work D:/DATA/RTLDesign/project2/HDL_CODE/top_tb.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+** Error: (vlog-42) Unsupported ModelSim library format for "D:/DATA/RTLDesign/project2/HDL_CODE/work". (Format: 4)
+
+** Error: Verilog Compiler exiting
+
+} {3.0 4.0 5.0 6.0} {}}

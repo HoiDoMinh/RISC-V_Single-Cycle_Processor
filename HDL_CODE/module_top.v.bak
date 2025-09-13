@@ -1,0 +1,74 @@
+
+module module_top(
+input clk,reset
+);
+//declare 
+wire [31:0] PC_top,instruction_top,Rd1_top,Rd2_top,ImmExt_top,mux1_top;
+wire RegWrite_top;
+wire [1:0] ALUOp_top,ALUSrc_top;
+
+//program counter
+Program_Counter pc(
+.clk(clk),
+.reset(reset),
+.PC_in(),
+.PC_out(PC_top));
+//pc adder 
+PCPlus4 pc_adder(
+.fromPC(PC_top),
+.nexttoPC());
+//instruction mem
+Instruction_Memory istr_mem(
+.clk(clk),
+.reset(reset),
+.read_address(PC_top),
+.instruction_out(instruction_top));
+
+//Registers File
+Reg_File reg_file(
+.clk(clk),.reset(reset),.RegWrite(RegWrite_top),
+.rs1(instruction_top[19:15]),.rs2(instruction_top[24:20]),.Rd(instruction_top[11:7]),
+.Write_data(),
+.read_data1(Rd1_top),.read_data2(Rd2_top)
+);
+//Immediate Gen
+ImmGen imm_gen(
+.opcode(instruction_top[6:0]),
+.instruction(instruction_top),
+.ImmExt(ImmExt_top)
+);
+//Control Unit
+
+Control_Unit control_unit(
+.instruction(instruction_top[6:0]),
+.Branch(),.MemRead(),.MemtoReg(),.MemWrite(),.ALUSrc(ALUSrc_top),.RegWrite(RegWrite_top),
+.ALUOp(ALUOp_top)
+
+);
+//ALU Control
+ALU_control alu_control(
+.fun7(instruction_top[30]),
+.fun3(instruction_top[14:12]),
+.ALUOp(ALUOp_top),
+.Control_out()
+);
+//ALU
+ALU alu(
+.A(Rd1_top),.B(mux1_top),
+.Control_in(),
+.zero(),
+.ALU_Result()
+);
+//ALU MUX
+MUX1 mux1(
+.sel1(ALUSrc_top),
+.A1(Rd2_top),.B1(ImmExt_top),
+.Mux1_out(mux1_top)
+);
+
+
+
+
+
+
+endmodule 

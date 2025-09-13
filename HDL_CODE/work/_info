@@ -1,0 +1,360 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/DATA/RTLDesign/project1/HDL_CODE
+vAdder
+!s110 1757779642
+!i10b 1
+!s100 :d^IU;hL<Gfb9L<nV`^8]2
+I?2z6cIkQ=<PQFd<_T1d?B2
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+Z1 dD:/DATA/RTLDesign/project2/HDL_CODE
+w1757779640
+8D:/DATA/RTLDesign/project2/HDL_CODE/Adder.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/Adder.v
+L0 2
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1757779642.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/Adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/Adder.v|
+!i113 1
+Z3 o-work work
+Z4 tCvgOpt 0
+n@adder
+vALU
+!s110 1757778310
+!i10b 1
+!s100 zPdb>Ooa@7bm>0oX5P8KJ0
+InTTESM7o>>@I3;E7YeIOO2
+R0
+R1
+w1757778292
+8D:/DATA/RTLDesign/project2/HDL_CODE/ALU.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/ALU.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1757778310.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/ALU.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/ALU.v|
+!i113 1
+R3
+R4
+n@a@l@u
+vALU_control
+!s110 1757778227
+!i10b 1
+!s100 Wk2oi_e9o^O^zFIe`7f4[0
+I3aIPhG9A:d4<?idLHAQa;1
+R0
+R1
+w1757778222
+8D:/DATA/RTLDesign/project2/HDL_CODE/ALU_control.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/ALU_control.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1757778227.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/ALU_control.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/ALU_control.v|
+!i113 1
+R3
+R4
+n@a@l@u_control
+vAND_Logic
+!s110 1757779533
+!i10b 1
+!s100 >:^j?QVkUCEGiE?5ho27`1
+IAKmCUI>T<GTz[]Z0GRHdA3
+R0
+R1
+w1757779525
+8D:/DATA/RTLDesign/project2/HDL_CODE/AND_Logic.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/AND_Logic.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1757779533.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/AND_Logic.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/AND_Logic.v|
+!i113 1
+R3
+R4
+n@a@n@d_@logic
+vControl_Unit
+!s110 1757774138
+!i10b 1
+!s100 3D=4Vn<bUDB0FljbjB2lW2
+I;cbGC9<a]4n?<jJ0[VPQ43
+R0
+R1
+w1757774137
+8D:/DATA/RTLDesign/project2/HDL_CODE/Control_Unit .v
+FD:/DATA/RTLDesign/project2/HDL_CODE/Control_Unit .v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1757774138.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/Control_Unit .v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/Control_Unit .v|
+!i113 1
+R3
+R4
+n@control_@unit
+vData_Memory
+!s110 1757778837
+!i10b 1
+!s100 iHl=dTQ9j1@oEX^6^=>bh1
+I^X`66if?L;GVfX:PQ]SiZ1
+R0
+R1
+w1757778823
+8D:/DATA/RTLDesign/project2/HDL_CODE/Data_Memory.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/Data_Memory.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1757778837.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/Data_Memory.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/Data_Memory.v|
+!i113 1
+R3
+R4
+n@data_@memory
+vImmGen
+!s110 1757768241
+!i10b 1
+!s100 ?4n@;ZCD2;5d=Tg?>Q2IG2
+IZIOhmK[b=o7[OZ3ETiH_B2
+R0
+R1
+w1757768240
+8D:/DATA/RTLDesign/project2/HDL_CODE/ImmGen.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/ImmGen.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1757768241.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/ImmGen.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/ImmGen.v|
+!i113 1
+R3
+R4
+n@imm@gen
+vInstruction_Memory
+!s110 1757784782
+!i10b 1
+!s100 CVGbMVNdkAf^lDjPUT?Od1
+I]:`kJ0Dm38^KT[>TiSA9F2
+R0
+R1
+w1757784766
+8D:/DATA/RTLDesign/project2/HDL_CODE/Instruction_Memory.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/Instruction_Memory.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1757784782.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/Instruction_Memory.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/Instruction_Memory.v|
+!i113 1
+R3
+R4
+n@instruction_@memory
+vmodule_top
+!s110 1757784786
+!i10b 1
+!s100 R53ADjMjR8WOmY[PA]13a0
+IizWZ0MmQ1M?3GD8V`fa9;1
+R0
+R1
+w1757783677
+8D:/DATA/RTLDesign/project2/HDL_CODE/module_top.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/module_top.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1757784786.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/module_top.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/module_top.v|
+!i113 1
+R3
+R4
+vMUX1
+!s110 1757779334
+!i10b 1
+!s100 L;[76CW]:CIYPeU:90o>c2
+I95jaGjcCBh_>e=ig^nfVd3
+R0
+R1
+w1757779333
+8D:/DATA/RTLDesign/project2/HDL_CODE/MUX1.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/MUX1.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1757779334.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/MUX1.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/MUX1.v|
+!i113 1
+R3
+R4
+n@m@u@x1
+vMUX2
+!s110 1757779373
+!i10b 1
+!s100 aMCFJWl6MBDl00KDOzEZD0
+Ikdi1P<LHmnShK21;UMJFW2
+R0
+R1
+w1757779321
+8D:/DATA/RTLDesign/project2/HDL_CODE/MUX2.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/MUX2.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1757779373.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/MUX2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/MUX2.v|
+!i113 1
+R3
+R4
+n@m@u@x2
+vMUX3
+!s110 1757783680
+!i10b 1
+!s100 4@bP8@GSaCUG<6a:z0N:E3
+I_f81KhMkl0d>ZXOe7do<m0
+R0
+R1
+w1757779372
+8D:/DATA/RTLDesign/project2/HDL_CODE/MUX3.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/MUX3.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1757783680.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/MUX3.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/MUX3.v|
+!i113 1
+R3
+R4
+n@m@u@x3
+vPCPlus4
+!s110 1757763690
+!i10b 1
+!s100 1B99J3fXjmON89Kf[TcC32
+ISzOM=GU3`?^_0W=4iT>XZ0
+R0
+R1
+w1757763686
+8D:/DATA/RTLDesign/project2/HDL_CODE/PCPlus4.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/PCPlus4.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1757763690.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/PCPlus4.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/PCPlus4.v|
+!i113 1
+R3
+R4
+n@p@c@plus4
+vProgram_Counter
+!s110 1757763302
+!i10b 1
+!s100 D1hFQmA]<4Q2YS<ocTMXS2
+I?18ZJH59aYIi;=J<@UKY13
+R0
+R1
+w1757763296
+8D:/DATA/RTLDesign/project2/HDL_CODE/Program_Counter.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/Program_Counter.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1757763302.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/Program_Counter.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/Program_Counter.v|
+!i113 1
+R3
+R4
+n@program_@counter
+vReg_File
+!s110 1757766368
+!i10b 1
+!s100 XIkFDH[m9o3aD7`V>J6Y[1
+I=2lYgM;aYVbB@F]G6EdXI3
+R0
+R1
+w1757766365
+8D:/DATA/RTLDesign/project2/HDL_CODE/Reg_File.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/Reg_File.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1757766368.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/Reg_File.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/Reg_File.v|
+!i113 1
+R3
+R4
+n@reg_@file
+vtop_tb
+!s110 1757784915
+!i10b 1
+!s100 0i1^gQ0?zfUkGk=49FkJN2
+I1aK5fGkk@Um:f=4<mQJ:11
+R0
+R1
+w1757784006
+8D:/DATA/RTLDesign/project2/HDL_CODE/top_tb.v
+FD:/DATA/RTLDesign/project2/HDL_CODE/top_tb.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1757784915.000000
+!s107 D:/DATA/RTLDesign/project2/HDL_CODE/top_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/DATA/RTLDesign/project2/HDL_CODE/top_tb.v|
+!i113 1
+R3
+R4
